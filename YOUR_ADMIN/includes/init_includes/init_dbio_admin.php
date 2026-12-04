@@ -16,8 +16,8 @@ if (empty($_SESSION['admin_id'])) {
     return;
 }
 
-define('DBIO_CURRENT_VERSION', '2.2.2-beta2');
-define('DBIO_CURRENT_UPDATE_DATE', '2026-10-11');
+define('DBIO_CURRENT_VERSION', '2.2.2');
+define('DBIO_CURRENT_UPDATE_DATE', '2026-12-04');
 
 $version_release_date = DBIO_CURRENT_VERSION . ' (' . DBIO_CURRENT_UPDATE_DATE . ')';
 
